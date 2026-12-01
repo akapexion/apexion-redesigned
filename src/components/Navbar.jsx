@@ -17,11 +17,8 @@ const contactSchema = z.object({
 });
 
 const NAV_ITEMS = [
-  ["Home", "/"],
-  ["About", "/about"],
-  ["Apps", "/apps"],
-  ["Case Studies", "/case-studies"],
-  ["Contact", "/contact"],
+  ["Who we are?", "/about"],
+  ["Case Studies", "/case-studies"]
 ];
 
 const Navbar = ({ activePage }) => {
